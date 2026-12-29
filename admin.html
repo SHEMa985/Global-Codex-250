@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="GLOBAL CODEX 250 Admin Dashboard">
+
+  <title>Admin Dashboard | GLOBAL CODEX 250</title>
+
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>GLOBAL <span>CODEX 250</span></h2>
+    <p class="admin-label">ADMIN PANEL</p>
+
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#videos">Manage Videos</a>
+      <a href="#ads">Manage Ads</a>
+      <a href="#articles">Manage Articles</a>
+      <a href="#social">Social Links</a>
+      <a href="#users">Manage Users</a>
+      <a href="#settings">Website Settings</a>
+    </nav>
+
+    <button id="logoutBtn" class="logout-btn" type="button">
+      Logout
+    </button>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <h1>Admin Dashboard</h1>
+        <p>Manage your website from one place.</p>
+      </div>
+
+      <span class="admin-badge">Administrator</span>
+    </header>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="section">
+      <h2>Website Overview</h2>
+
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <h3>Videos</h3>
+          <p id="videoCount">0</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Advertisements</h3>
+          <p id="adCount">0</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Articles</h3>
+          <p id="articleCount">0</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Users</h3>
+          <p id="userCount">0</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MANAGE VIDEOS -->
+    <section id="videos" class="section">
+      <h2>Manage Videos</h2>
+
+      <form id="videoForm">
+
+        <input
+          id="videoTitle"
+          type="text"
+          placeholder="Video title"
+          required
+        >
+
+        <input
+          id="videoUrl"
+          type="url"
+          placeholder="Video URL"
+          required
+        >
+
+        <input
+          id="videoThumbnail"
+          type="url"
+          placeholder="Thumbnail image URL"
+        >
+
+        <select id="videoCategory" required>
+          <option value="">Choose page</option>
+          <option value="social-media">Social Media</option>
+          <option value="web-development">Web Development</option>
+          <option value="mobile-apps">Mobile Apps</option>
+        </select>
+
+        <button type="submit">Publish Video</button>
+
+      </form>
+
+      <div id="videoList"></div>
+    </section>
+
+    <!-- MANAGE ADVERTISEMENTS -->
+    <section id="ads" class="section">
+      <h2>Manage Advertisements</h2>
+
+      <form id="adForm">
+
+        <input
+          id="adTitle"
+          type="text"
+          placeholder="Advertisement title"
+          required
+        >
+
+        <input
+          id="adImage"
+          type="url"
+          placeholder="Advertisement image URL"
+          required
+        >
+
+        <input
+          id="adUrl"
+          type="url"
+          placeholder="Advertisement destination URL"
+          required
+        >
+
+        <select id="adPosition" required>
+          <option value="">Choose placement</option>
+          <option value="top">Top</option>
+          <option value="middle">Middle</option>
+          <option value="bottom">Bottom</option>
+        </select>
+
+        <button type="submit">Publish Advertisement</button>
+
+      </form>
+
+      <div id="adList"></div>
+    </section>
+
+    <!-- MANAGE ARTICLES -->
+    <section id="articles" class="section">
+
+      <h2>Manage Articles</h2>
+
+      <p>
+        Create educational articles for GLOBAL CODEX 250 visitors.
+      </p>
+
+      <form id="articleForm">
+
+        <!-- ARTICLE TITLE -->
+        <label for="articleTitle">Article Title</label>
+
+        <input
+          id="articleTitle"
+          type="text"
+          placeholder="Enter article title"
+          required
+        >
+
+        <!-- ARTICLE IMAGE -->
+        <label for="articleImage">Article Cover Image</label>
+
+        <input
+          id="articleImage"
+          type="file"
+          accept="image/*"
+          required
+        >
+
+        <small>
+          Select an image from your phone.
+        </small>
+
+        <!-- ARTICLE CATEGORY -->
+        <label for="articleCategory">Article Category</label>
+
+        <select id="articleCategory" required>
+          <option value="">Choose category</option>
+          <option value="social-media">Social Media</option>
+          <option value="web-development">Web Development</option>
+          <option value="mobile-apps">Mobile Apps</option>
+        </select>
+
+        <!-- ARTICLE CONTENT -->
+        <label for="articleContent">Article Content</label>
+
+        <textarea
+          id="articleContent"
+          rows="12"
+          placeholder="Write your complete article here..."
+          required
+        ></textarea>
+
+        <!-- OPTIONAL VIDEO -->
+        <label for="articleVideoUrl">
+          Optional Video Link
+        </label>
+
+        <input
+          id="articleVideoUrl"
+          type="url"
+          placeholder="https://www.youtube.com/watch?v=..."
+        >
+
+        <small>
+          Add a YouTube or other video platform link if available.
+        </small>
+
+        <!-- PUBLISH -->
+        <button type="submit">
+          Publish Article
+        </button>
+
+        <div
+          id="articleMessage"
+          class="form-message"
+          aria-live="polite"
+        ></div>
+
+      </form>
+
+      <!-- PUBLISHED ARTICLES -->
+      <div id="articleList">
+      </div>
+
+    </section>
+
+    <!-- SOCIAL LINKS -->
+    <section id="social" class="section">
+
+      <h2>Manage Social Links</h2>
+
+      <form id="socialForm">
+
+        <select id="socialPlatform" required>
+          <option value="">Choose platform</option>
+          <option value="Instagram">Instagram</option>
+          <option value="YouTube">YouTube</option>
+          <option value="TikTok">TikTok</option>
+          <option value="Facebook">Facebook</option>
+        </select>
+
+        <input
+          id="socialUrl"
+          type="url"
+          placeholder="Your social media profile URL"
+          required
+        >
+
+        <button type="submit">Save Social Link</button>
+
+      </form>
+
+      <div id="socialList"></div>
+
+    </section>
+
+    <!-- MANAGE USERS -->
+    <section id="users" class="section">
+
+      <h2>Manage Users</h2>
+
+      <div id="usersList">
+        User management will appear here.
+      </div>
+
+    </section>
+
+    <!-- WEBSITE SETTINGS -->
+    <section id="settings" class="section">
+
+      <h2>Website Settings</h2>
+
+      <p>
+        Website management settings will appear here.
+      </p>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="admin.js"></script>
+
+</body>
+</html>

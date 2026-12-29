@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Technology Articles & Tutorials | GLOBAL CODEX 250</title>
+
+  <meta name="description" content="Explore technology articles, social media tips, web development tutorials, mobile app development and digital learning resources from GLOBAL CODEX 250.">
+
+  <meta name="keywords" content="GLOBAL CODEX 250, Technology Articles, Web Development Tutorials, Social Media Tips, Mobile App Development, Digital Learning">
+
+  <meta name="author" content="GLOBAL CODEX 250">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b1220">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Technology Articles | GLOBAL CODEX 250">
+  <meta property="og:description" content="Read technology articles, tutorials and digital learning resources.">
+  <meta property="og:site_name" content="GLOBAL CODEX 250">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Articles | GLOBAL CODEX 250">
+  <meta name="twitter:description" content="Explore technology articles and digital skills.">
+
+  <link rel="stylesheet" href="articles.css">
+
+  <script type="module" src="articles.js"></script>
+</head>
+
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <a href="index.html" class="logo">
+      GLOBAL CODEX <span>250</span>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="social-media.html">Social Media</a>
+      <a href="web-development.html">Web Development</a>
+      <a href="mobile-apps.html">Mobile Apps</a>
+      <a href="articles.html" class="active">Articles</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div>
+      <span class="tag">
+        KNOWLEDGE • INNOVATION • TECHNOLOGY
+      </span>
+
+      <h1>
+        Explore Our <span>Articles</span>
+      </h1>
+
+      <p>
+        Discover useful knowledge, technology updates,
+        tutorials and ideas to grow your digital skills.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- ARTICLES LIST -->
+    <section id="articlesSection">
+
+      <div class="section-heading">
+
+        <div>
+          <h2>Latest Articles</h2>
+
+          <p>
+            Learn something new and improve your digital knowledge.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- SEARCH ARTICLES -->
+      <div class="article-search">
+
+        <span class="search-icon">⌕</span>
+
+        <input
+          type="search"
+          id="articleSearch"
+          placeholder="Search articles by title or category..."
+          aria-label="Search articles by title or category"
+        >
+
+      </div>
+
+      <!-- SEARCH RESULTS MESSAGE -->
+      <p id="searchMessage" class="search-message"></p>
+
+      <!-- ARTICLES CONTAINER -->
+      <div id="articlesContainer" class="articles-grid">
+
+        <p class="loading">
+          Loading articles...
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- FULL ARTICLE DETAILS -->
+    <section id="articleDetails" class="article-details" hidden>
+
+      <button id="backToArticles" type="button">
+        ← Back to Articles
+      </button>
+
+      <div id="articleDetailsContent"></div>
+
+    </section>
+
+    <!-- GENERAL MESSAGE -->
+    <p
+      id="articlesMessage"
+      class="message"
+      aria-live="polite">
+    </p>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <h2>GLOBAL CODEX 250</h2>
+
+    <p>
+      Connecting Knowledge With The Digital World.
+    </p>
+
+    <p>
+      © <span id="year">2026</span>
+      GLOBAL CODEX 250. All rights reserved.
+    </p>
+
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile | GLOBAL CODEX 250</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">GLOBAL <span>CODEX 250</span></a>
+    <a href="index.html" class="back-link">← Home</a>
+  </header>
+
+  <main class="container">
+    <section class="profile-heading">
+      <div class="avatar" id="avatar">U</div>
+      <div>
+        <h1>My Profile</h1>
+        <p>Manage your account information</p>
+      </div>
+    </section>
+
+    <div id="statusMessage" class="status" role="status"></div>
+
+    <section class="profile-card">
+      <h2>Personal Information</h2>
+
+      <form id="profileForm">
+        <label for="fullName">Full Name</label>
+        <input id="fullName" type="text" placeholder="Your full name" required>
+
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Your username" required>
+
+        <label for="country">Country</label>
+        <input id="country" type="text" placeholder="Your country">
+
+        <label for="language">Preferred Language</label>
+        <select id="language">
+          <option value="en">English</option>
+          <option value="rw">Kinyarwanda</option>
+          <option value="sw">Kiswahili</option>
+          <option value="fr">French</option>
+        </select>
+
+        <button type="submit" class="primary-btn">
+          Save Changes
+        </button>
+      </form>
+    </section>
+
+    <section class="profile-card">
+      <h2>Account Information</h2>
+
+      <div class="info-row">
+        <span>Email Address</span>
+        <strong id="emailAddress">Loading...</strong>
+      </div>
+
+      <div class="info-row">
+        <span>Account ID</span>
+        <strong id="accountId">Loading...</strong>
+      </div>
+    </section>
+
+    <section class="profile-card">
+      <h2>Security Settings</h2>
+
+      <form id="passwordForm">
+        <label for="newPassword">New Password</label>
+        <input id="newPassword" type="password"
+          minlength="8" placeholder="Enter new password" required>
+
+        <label for="confirmPassword">Confirm New Password</label>
+        <input id="confirmPassword" type="password"
+          minlength="8" placeholder="Confirm new password" required>
+
+        <button type="submit" class="primary-btn">
+          Update Password
+        </button>
+      </form>
+    </section>
+
+    <section class="profile-card logout-card">
+      <h2>Account Session</h2>
+      <p>Sign out of your GLOBAL CODEX 250 account.</p>
+      <button id="logoutBtn" class="logout-btn" type="button">
+        Logout
+      </button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 GLOBAL CODEX 250. All rights reserved.</p>
+  </footer>
+<script type="module" src="auth-guard.js"></script>
+  <script type="module" src="profile.js"></script>
+</body>
+</html>
